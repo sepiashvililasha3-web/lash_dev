@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-star">★</span>
+        <span class="logo-text">StarHotel</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#" data-page="home" class="nav-link active">Home</a></li>
+        <li><a href="#" data-page="rooms" class="nav-link">Rooms</a></li>
+        <li><a href="#" data-page="hotels" class="nav-link">Hotels</a></li>
+        <li><a href="#" data-page="bookings" class="nav-link">My Bookings</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+  </nav>
+ 
+ 
+  <div id="page-home" class="page active">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-sub">Welcome to luxury</p>
+        <h1 class="hero-title">Five Star<br/><em>Hotels</em></h1>
+        <p class="hero-desc">And we like to keep it that way.</p>
+        <button class="btn-primary" data-page="hotels">Explore Hotels</button>
+      </div>
+      <div class="hero-scroll-hint">scroll</div>
+    </section>
+ 
+    <section class="usp-section">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2>Exceptional <em>Experiences</em></h2>
+      </div>
+      <div class="usp-grid">
+        <div class="usp-card">
+          <div class="usp-icon">🍷</div>
+          <h3>Beverages Included</h3>
+          <p>Enjoy complimentary beverages throughout your stay, from morning coffee to evening cocktails.</p>
+        </div>
+        <div class="usp-card">
+          <div class="usp-icon">🛎️</div>
+          <h3>Stay First, Pay After</h3>
+          <p>Book with confidence. Settle your bill at checkout — no upfront payment required.</p>
+        </div>
+        <div class="usp-card">
+          <div class="usp-icon">🍽️</div>
+          <h3>24-Hour Restaurant</h3>
+          <p>Our world-class kitchen never closes. Fine dining available around the clock.</p>
+        </div>
+        <div class="usp-card">
+          <div class="usp-icon">💆</div>
+          <h3>Spa Included</h3>
+          <p>Rejuvenate with access to our full-service spa, included in every stay.</p>
+        </div>
+      </div>
+    </section>
+ 
+    <section class="featured-rooms-section">
+      <div class="section-header">
+        <span class="section-tag">Top Picks</span>
+        <h2>Guests' Favourite <em>Rooms</em></h2>
+      </div>
+      <div class="rooms-grid" id="home-rooms-grid">
+        <div class="room-skeleton"></div>
+        <div class="room-skeleton"></div>
+        <div class="room-skeleton"></div>
+      </div>
+    </section>
+  </div>
+ 
+  <div id="page-rooms" class="page">
+    <div class="page-hero-mini">
+      <h1>Our <em>Rooms</em></h1>
+      <p>Find the perfect space for your stay</p>
+    </div>
+ 
+    <div class="filter-bar" id="filter-bar">
+      <div class="filter-inner">
+        <div class="filter-group">
+          <label>Room Type</label>
+          <select id="filter-type">
+            <option value="">All Types</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Price From (€)</label>
+          <input type="number" id="filter-price-from" placeholder="0" min="0" />
+        </div>
+        <div class="filter-group">
+          <label>Price To (€)</label>
+          <input type="number" id="filter-price-to" placeholder="9999" min="0" />
+        </div>
+        <div class="filter-group">
+          <label>Max Guests</label>
+          <select id="filter-guests">
+            <option value="">Any</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Check-in</label>
+          <input type="date" id="filter-checkin" />
+        </div>
+        <div class="filter-group">
+          <label>Check-out</label>
+          <input type="date" id="filter-checkout" />
+        </div>
+        <div class="filter-actions">
+          <button class="btn-primary" id="btn-filter">Apply</button>
+          <button class="btn-ghost" id="btn-reset">Reset</button>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="rooms-grid full" id="rooms-grid">
+      <div class="room-skeleton"></div>
+      <div class="room-skeleton"></div>
+      <div class="room-skeleton"></div>
+      <div class="room-skeleton"></div>
+    </div>
+  </div>
+ 
+  <div id="page-hotels" class="page">
+    <div class="page-hero-mini">
+      <h1>Our <em>Hotels</em></h1>
+      <p>Discover our properties around the world</p>
+    </div>
+ 
+    <div class="city-tabs" id="city-tabs">
+      <button class="city-tab active" data-city="">All Cities</button>
+    </div>
+ 
+    <div class="hotels-grid" id="hotels-grid">
+      <div class="room-skeleton"></div>
+      <div class="room-skeleton"></div>
+      <div class="room-skeleton"></div>
+    </div>
+  </div>
+ 
+  <div id="page-bookings" class="page">
+    <div class="page-hero-mini">
+      <h1>My <em>Bookings</em></h1>
+      <p>Manage your reservations</p>
+    </div>
+    <div class="bookings-wrapper">
+      <div id="bookings-table-wrap">
+        <p class="empty-msg" id="bookings-empty">Loading bookings...</p>
+        <table class="bookings-table" id="bookings-table" style="display:none">
+          <thead>
+            <tr>
+              <th>Hotel</th>
+              <th>Room</th>
+              <th>Customer</th>
+              <th>Status</th>
+              <th>Check-in</th>
+              <th>Check-out</th>
+              <th>Total</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="bookings-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+ 
+  <div id="booking-modal" class="modal-overlay" style="display:none">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-left">
+        <img id="modal-room-img" src="" alt="Room" />
+        <div class="modal-room-info">
+          <h2 id="modal-room-name">Room Name</h2>
+          <p id="modal-room-price" class="modal-price">€0 / night</p>
+          <p id="modal-room-guests" class="modal-guests">👤 Max guests</p>
+        </div>
+      </div>
+      <div class="modal-right">
+        <h3>Book This Room</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="book-name" placeholder="John Doe" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="book-phone" placeholder="+1 234 567 890" />
+        </div>
+        <div class="form-group">
+          <label>Check-in Date</label>
+          <input type="date" id="book-checkin" />
+        </div>
+        <div class="form-group">
+          <label>Check-out Date</label>
+          <input type="date" id="book-checkout" />
+        </div>
+        <div class="modal-total">
+          <span>Total Price:</span>
+          <span id="modal-total-price" class="total-amount">€0</span>
+        </div>
+        <button class="btn-primary full-width" id="btn-book-confirm">Confirm Booking</button>
+        <p id="booking-msg" class="booking-msg"></p>
+      </div>
+    </div>
+  </div>
+ 
+  <div id="hotel-modal" class="modal-overlay" style="display:none">
+    <div class="modal hotel-modal">
+      <button class="modal-close" id="hotel-modal-close">&times;</button>
+      <div class="hotel-modal-header">
+        <img id="hotel-modal-img" src="" alt="Hotel" />
+        <div class="hotel-modal-info">
+          <h2 id="hotel-modal-name">Hotel</h2>
+          <p id="hotel-modal-address">📍 Address</p>
+          <p id="hotel-modal-city">🏙️ City</p>
+        </div>
+      </div>
+      <div class="hotel-modal-rooms">
+        <h3>Rooms in this hotel</h3>
+        <div class="rooms-grid" id="hotel-modal-rooms-grid"></div>
+      </div>
+    </div>
+  </div>
+ 
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-star">★</span> StarHotel
+      </div>
+      <p>© 2024 IT Academy Step — All Rights Reserved</p>
+    </div>
+  </footer>
+ 
+  <script src="app.js"></script>
+
+    
+</body>
+</html>
